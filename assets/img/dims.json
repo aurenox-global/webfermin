@@ -1,0 +1,207 @@
+{
+ "escultura-ondas": {
+  "w": 900,
+  "h": 1600,
+  "ar": 0.5625
+ },
+ "figura-en-pie": {
+  "w": 900,
+  "h": 1600,
+  "ar": 0.5625
+ },
+ "columna-rosa": {
+  "w": 1080,
+  "h": 1080,
+  "ar": 1.0
+ },
+ "figura-corpuscular": {
+  "w": 450,
+  "h": 800,
+  "ar": 0.5625
+ },
+ "figura-alada": {
+  "w": 900,
+  "h": 1600,
+  "ar": 0.5625
+ },
+ "pintura-alada-amarilla": {
+  "w": 758,
+  "h": 1216,
+  "ar": 0.6234
+ },
+ "pintura-figura-azul": {
+  "w": 768,
+  "h": 1206,
+  "ar": 0.6368
+ },
+ "exposicion-01": {
+  "w": 1600,
+  "h": 900,
+  "ar": 1.7778
+ },
+ "exposicion-02": {
+  "w": 1600,
+  "h": 900,
+  "ar": 1.7778
+ },
+ "dibujo-tortuga-grupo": {
+  "w": 1024,
+  "h": 1024,
+  "ar": 1.0
+ },
+ "retrato-fermin-01": {
+  "w": 853,
+  "h": 1280,
+  "ar": 0.6664
+ },
+ "dibujo-tortuga-02": {
+  "w": 1024,
+  "h": 1024,
+  "ar": 1.0
+ },
+ "dibujo-tortuga-03": {
+  "w": 1024,
+  "h": 1024,
+  "ar": 1.0
+ },
+ "dibujo-tortuga-04": {
+  "w": 1024,
+  "h": 1024,
+  "ar": 1.0
+ },
+ "tortuga-bronce-01": {
+  "w": 320,
+  "h": 320,
+  "ar": 1.0
+ },
+ "tortuga-bronce-02": {
+  "w": 1024,
+  "h": 1024,
+  "ar": 1.0
+ },
+ "armazon-figuras-01": {
+  "w": 1080,
+  "h": 1080,
+  "ar": 1.0
+ },
+ "armazon-figuras-02": {
+  "w": 1080,
+  "h": 1080,
+  "ar": 1.0
+ },
+ "tortuga-terracota-01": {
+  "w": 900,
+  "h": 1600,
+  "ar": 0.5625
+ },
+ "tortuga-terracota-02": {
+  "w": 900,
+  "h": 1600,
+  "ar": 0.5625
+ },
+ "retrato-fermin-02": {
+  "w": 1280,
+  "h": 853,
+  "ar": 1.5006
+ },
+ "taller-01": {
+  "w": 737,
+  "h": 1600,
+  "ar": 0.4606
+ },
+ "taller-02": {
+  "w": 737,
+  "h": 1600,
+  "ar": 0.4606
+ },
+ "taller-violin-01": {
+  "w": 800,
+  "h": 800,
+  "ar": 1.0
+ },
+ "taller-violin-02": {
+  "w": 810,
+  "h": 1080,
+  "ar": 0.75
+ },
+ "retrato-fermin-03": {
+  "w": 1080,
+  "h": 1080,
+  "ar": 1.0
+ },
+ "taller-interior": {
+  "w": 1600,
+  "h": 1066,
+  "ar": 1.5009
+ },
+ "taller-03": {
+  "w": 526,
+  "h": 789,
+  "ar": 0.6667
+ },
+ "tortugas-mesa": {
+  "w": 1280,
+  "h": 720,
+  "ar": 1.7778
+ },
+ "ceramica-color": {
+  "w": 1200,
+  "h": 1600,
+  "ar": 0.75
+ },
+ "tortuga-verde": {
+  "w": 1600,
+  "h": 1066,
+  "ar": 1.5009
+ },
+ "conjunto-ceramica-01": {
+  "w": 1200,
+  "h": 1600,
+  "ar": 0.75
+ },
+ "conjunto-ceramica-02": {
+  "w": 1200,
+  "h": 1600,
+  "ar": 0.75
+ },
+ "zapatos-ceramica": {
+  "w": 1200,
+  "h": 1600,
+  "ar": 0.75
+ },
+ "conjunto-ceramica-03": {
+  "w": 1200,
+  "h": 1600,
+  "ar": 0.75
+ },
+ "conjunto-ceramica-04": {
+  "w": 1200,
+  "h": 1600,
+  "ar": 0.75
+ },
+ "horno-01": {
+  "w": 1052,
+  "h": 1600,
+  "ar": 0.6575
+ },
+ "horno-02": {
+  "w": 1110,
+  "h": 1600,
+  "ar": 0.6937
+ },
+ "dibujo-taller-01": {
+  "w": 526,
+  "h": 756,
+  "ar": 0.6958
+ },
+ "dibujo-taller-02": {
+  "w": 526,
+  "h": 756,
+  "ar": 0.6958
+ },
+ "retrato-fermin-04": {
+  "w": 1066,
+  "h": 1599,
+  "ar": 0.6667
+ }
+}
