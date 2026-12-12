@@ -146,30 +146,25 @@
     if (e.key === 'ArrowRight') openAt(index + 1);
   });
 
-  /* Formulario → mailto ---------------------------------------------------- */
+  /* Formulario → WhatsApp -------------------------------------------------- */
   var form = document.getElementById('contact-form');
   var note = document.getElementById('form-note');
+  var WA_NUMBER = '5355554588';
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var nombre = form.nombre.value.trim();
-      var email = form.email.value.trim();
       var interes = form.interes.value;
       var mensaje = form.mensaje.value.trim();
-      if (!nombre || !email || !mensaje) {
-        note.textContent = 'Faltan datos: nombre, correo y mensaje.';
+      if (!nombre || !mensaje) {
+        note.textContent = 'Faltan datos: nombre y mensaje.';
         return;
       }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        note.textContent = 'Revisa el correo electrónico.';
-        return;
-      }
-      var body = 'Nombre: ' + nombre + '\nCorreo: ' + email + '\nInterés: ' + interes + '\n\n' + mensaje;
-      var href = 'mailto:estudio@ferminbarrera.com?subject=' +
-        encodeURIComponent('Consulta desde la web — ' + interes) +
-        '&body=' + encodeURIComponent(body);
-      window.location.href = href;
-      note.textContent = 'Abriendo tu cliente de correo…';
+      var texto = 'Hola Fermín, soy ' + nombre + '.\n' +
+        'Me interesa: ' + interes + '.\n\n' + mensaje;
+      var url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(texto);
+      window.open(url, '_blank', 'noopener');
+      note.textContent = 'Abriendo WhatsApp…';
     });
   }
 

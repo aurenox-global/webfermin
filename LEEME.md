@@ -44,13 +44,15 @@ webfermin/
 
 Solo están verificados el nombre, la fecha y el lugar de nacimiento. Todo lo demás está marcado como provisional:
 
-- [ ] **Correo**: `estudio@ferminbarrera.com` es un placeholder → sustituir en `index.html` (formulario, bloque de contacto y `mailto` en `js/main.js`).
-- [ ] **Instagram**: `@ferminbarrera` es placeholder (`data-placeholder="instagram"`).
+- [x] **Instagram**: https://www.instagram.com/fermin.barrera90
+- [x] **WhatsApp**: +53 5 555 4588 (el formulario abre WhatsApp con el mensaje ya escrito)
+- [ ] **Correo**: no hay correo público; si Fermín quiere uno, añadir bloque en contacto.
 - [ ] **Títulos y materiales** de las piezas: se han usado títulos descriptivos («Sin título», «Figura en pie», «Conjunto»…) y materiales observables en las fotos. Confirmar con el artista.
 - [ ] **Años** de las obras: omitidos a propósito para no inventar cronología.
 - [ ] **Trayectoria/exposiciones**: no incluida por falta de datos. Cuando los haya, añadir una sección «Exposiciones» entre «El fuego» y «Biografía».
 - [ ] **Texto biográfico**: ampliar con formación, premios, ferias y colecciones.
 - [ ] **Nota del pie**: «Sitio preliminar…» — quitar en la versión final.
+- [ ] **Foto de hero**: retrato dibujando con gafas (actualizado 12-12).
 - [ ] **Dominio**: sugeridos `ferminbarrera.com` / `ferminbarrera.cu`.
 
 ## Detalles técnicos
