@@ -4,6 +4,12 @@
 
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* Idioma ---------------------------------------------------------------- */
+  if (window.FerminI18N) window.FerminI18N.init();
+  function tr(key, fallback) {
+    return window.FerminI18N ? window.FerminI18N.t(key, window.FerminI18N.lang) : fallback;
+  }
+
   /* Año en el pie ---------------------------------------------------------- */
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
@@ -157,14 +163,14 @@
       var interes = form.interes.value;
       var mensaje = form.mensaje.value.trim();
       if (!nombre || !mensaje) {
-        note.textContent = 'Faltan datos: nombre y mensaje.';
+        note.textContent = tr('form.errMissing', 'Faltan datos: nombre y mensaje.');
         return;
       }
       var texto = 'Hola Fermín, soy ' + nombre + '.\n' +
         'Me interesa: ' + interes + '.\n\n' + mensaje;
       var url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(texto);
       window.open(url, '_blank', 'noopener');
-      note.textContent = 'Abriendo WhatsApp…';
+      note.textContent = tr('form.opening', 'Abriendo WhatsApp…');
     });
   }
 

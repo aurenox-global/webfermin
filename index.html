@@ -17,7 +17,7 @@
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
-<a class="skip" href="#obra">Saltar a la obra</a>
+<a class="skip" href="#obra" data-i18n="skip">Saltar a la obra</a>
 
 <header class="site-head" id="top">
   <a class="brand" href="#top" aria-label="Fermín Barrera, inicio">
@@ -25,13 +25,18 @@
     <span class="brand-name">Fermín <em>Barrera</em></span>
   </a>
   <nav class="nav" id="nav" aria-label="Principal">
-    <a href="#serie">Serie</a>
-    <a href="#obra">Obra</a>
-    <a href="#taller">Taller</a>
-    <a href="#bio">Biografía</a>
-    <a href="#contacto">Contacto</a>
+    <a href="#serie" data-i18n="nav.serie">Serie</a>
+    <a href="#obra" data-i18n="nav.obra">Obra</a>
+    <a href="#taller" data-i18n="nav.taller">Taller</a>
+    <a href="#bio" data-i18n="nav.bio">Biografía</a>
+    <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
   </nav>
-  <a class="btn btn-sm head-cta" href="#contacto">Escribir <span aria-hidden="true">↗</span></a>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-lang="es" class="is-active" aria-pressed="true">ES</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+  <a class="btn btn-sm head-cta" href="#contacto"><span data-i18n="nav.cta">Escribir</span> <span aria-hidden="true">↗</span></a>
   <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
     <span></span><span></span>
   </button>
@@ -43,47 +48,47 @@
   <section class="hero">
     <div class="hero-copy">
       <p class="eyebrow reveal"><span class="dot"></span>Santiago de Cuba · 1990</p>
-      <h1 class="reveal">Barro,<br>cuerpo,<br><em>memoria.</em></h1>
-      <p class="lede reveal">Cerámica, escultura y dibujo de <strong>Fermín Barrera Hernández</strong>. Figuras que se apilan, se estiran y multiplican sus piernas hasta volverse otra cosa.</p>
+      <h1 class="reveal" data-i18n-html="hero.title">Barro,<br>cuerpo,<br><em>memoria.</em></h1>
+      <p class="lede reveal" data-i18n-html="hero.lede">Cerámica, escultura y dibujo de <strong>Fermín Barrera Hernández</strong>. Figuras que se apilan, se estiran y multiplican sus piernas hasta volverse otra cosa.</p>
       <div class="hero-actions reveal">
-        <a class="btn" href="#obra">Ver la obra</a>
-        <a class="link-arrow" href="#serie">Serie Tortuga <span aria-hidden="true">→</span></a>
+        <a class="btn" href="#obra" data-i18n="hero.btn1">Ver la obra</a>
+        <a class="link-arrow" href="#serie"><span data-i18n="hero.btn2">Serie Tortuga</span> <span aria-hidden="true">→</span></a>
       </div>
     </div>
 
     <figure class="hero-fig reveal">
-      <img src="assets/img/retrato-fermin-01.jpg" width="933" height="1400" alt="Retrato en blanco y negro de Fermín Barrera Hernández con gafas, dibujando en un cuaderno." fetchpriority="high">
-      <figcaption><span>Fermín Barrera Hernández</span><span>Taller · Santiago de Cuba</span></figcaption>
+      <img src="assets/img/retrato-fermin-01.jpg" width="933" height="1400" data-i18n-alt="hero.alt" alt="Retrato en blanco y negro de Fermín Barrera Hernández con gafas, dibujando en un cuaderno." fetchpriority="high">
+      <figcaption><span>Fermín Barrera Hernández</span><span data-i18n="hero.cap2">Taller · Santiago de Cuba</span></figcaption>
     </figure>
 
-    <p class="hero-side" aria-hidden="true">CERÁMICA — ESCULTURA — DIBUJO</p>
+    <p class="hero-side" aria-hidden="true" data-i18n="hero.side">CERÁMICA — ESCULTURA — DIBUJO</p>
   </section>
 
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      <span>Terracota</span><i>✳</i><span>Bronce</span><i>✳</i><span>Papel</span><i>✳</i><span>Técnica mixta</span><i>✳</i>
-      <span>Terracota</span><i>✳</i><span>Bronce</span><i>✳</i><span>Papel</span><i>✳</i><span>Técnica mixta</span><i>✳</i>
-      <span>Terracota</span><i>✳</i><span>Bronce</span><i>✳</i><span>Papel</span><i>✳</i><span>Técnica mixta</span><i>✳</i>
+      <span data-i18n="ticker.1">Terracota</span><i>✳</i><span data-i18n="ticker.2">Bronce</span><i>✳</i><span data-i18n="ticker.3">Papel</span><i>✳</i><span data-i18n="ticker.4">Técnica mixta</span><i>✳</i>
+      <span data-i18n="ticker.1">Terracota</span><i>✳</i><span data-i18n="ticker.2">Bronce</span><i>✳</i><span data-i18n="ticker.3">Papel</span><i>✳</i><span data-i18n="ticker.4">Técnica mixta</span><i>✳</i>
+      <span data-i18n="ticker.1">Terracota</span><i>✳</i><span data-i18n="ticker.2">Bronce</span><i>✳</i><span data-i18n="ticker.3">Papel</span><i>✳</i><span data-i18n="ticker.4">Técnica mixta</span><i>✳</i>
     </div>
   </div>
 
   <!-- ───────────────────────── MIRADA ───────────────────────── -->
   <section class="manifesto section" id="mirada">
-    <p class="label reveal">01 — La mirada</p>
+    <p class="label reveal" data-i18n="mirada.label">01 — La mirada</p>
     <div class="manifesto-grid">
-      <h2 class="big reveal">Una figura nunca está sola: siempre lleva <em>otras</em> dentro.</h2>
+      <h2 class="big reveal" data-i18n-html="mirada.h2">Una figura nunca está sola: siempre lleva <em>otras</em> dentro.</h2>
       <div class="pillars">
         <article class="reveal">
-          <h3>Materia</h3>
-          <p>El barro se modela a mano, sin molde. Cada pieza conserva la huella de los dedos, las grietas del secado y el color que deja el horno. Nada se pule hasta desaparecer.</p>
+          <h3 data-i18n="mirada.h3a">Materia</h3>
+          <p data-i18n="mirada.p1">El barro se modela a mano, sin molde. Cada pieza conserva la huella de los dedos, las grietas del secado y el color que deja el horno. Nada se pule hasta desaparecer.</p>
         </article>
         <article class="reveal">
-          <h3>Cuerpo</h3>
-          <p>El punto de partida es siempre el cuerpo humano: cuerpos gruesos, alados, sin brazos, con piernas de más. La figura se deforma hasta que aparece el animal que llevaba dentro.</p>
+          <h3 data-i18n="mirada.h3b">Cuerpo</h3>
+          <p data-i18n="mirada.p2">El punto de partida es siempre el cuerpo humano: cuerpos gruesos, alados, sin brazos, con piernas de más. La figura se deforma hasta que aparece el animal que llevaba dentro.</p>
         </article>
         <article class="reveal">
-          <h3>Repetición</h3>
-          <p>Una misma forma se dibuja decenas de veces antes de existir en volumen. El dibujo es el cuaderno de campo donde la idea se prueba, se rompe y se vuelve a armar.</p>
+          <h3 data-i18n="mirada.h3c">Repetición</h3>
+          <p data-i18n="mirada.p3">Una misma forma se dibuja decenas de veces antes de existir en volumen. El dibujo es el cuaderno de campo donde la idea se prueba, se rompe y se vuelve a armar.</p>
         </article>
       </div>
     </div>
@@ -93,30 +98,30 @@
   <section class="serie" id="serie">
     <div class="serie-inner">
       <header class="serie-head">
-        <p class="label label-light reveal">02 — Serie · Obra reciente</p>
-        <h2 class="reveal">La tortuga de<br><em>demasiadas</em> piernas</h2>
+        <p class="label label-light reveal" data-i18n="serie.label">02 — Serie · Obra reciente</p>
+        <h2 class="reveal" data-i18n-html="serie.h2">La tortuga de<br><em>demasiadas</em> piernas</h2>
         <div class="serie-text reveal">
-          <p>Un caparazón sostiene un cuerpo que no termina de decidir cuántos son. Las piernas —humanas, nerviosas, de distinto tamaño— empujan hacia todos lados. La tortuga avanza, pero también se dispersa.</p>
-          <p>La serie existe en tres materias: el dibujo a tinta, la terracota cruda y el bronce. En cada una cambia el peso, el brillo y la manera de ocupar el suelo.</p>
+          <p data-i18n="serie.p1">Un caparazón sostiene un cuerpo que no termina de decidir cuántos son. Las piernas —humanas, nerviosas, de distinto tamaño— empujan hacia todos lados. La tortuga avanza, pero también se dispersa.</p>
+          <p data-i18n="serie.p2">La serie existe en tres materias: el dibujo a tinta, la terracota cruda y el bronce. En cada una cambia el peso, el brillo y la manera de ocupar el suelo.</p>
         </div>
       </header>
 
       <div class="serie-grid">
         <figure class="serie-main reveal">
-          <img src="assets/img/tortuga-bronce-02.jpg" width="1024" height="1024" loading="lazy" alt="Escultura en bronce de una tortuga con numerosas piernas humanas sobre una base circular.">
-          <figcaption><span>Tortuga multípeda</span><span>Bronce · pieza única</span></figcaption>
+          <img src="assets/img/tortuga-bronce-02.jpg" width="1024" height="1024" loading="lazy" data-i18n-alt="serie.alt1" alt="Escultura en bronce de una tortuga con numerosas piernas humanas sobre una base circular.">
+          <figcaption><span data-i18n="serie.cap1">Tortuga multípeda</span><span data-i18n="serie.meta1">Bronce · pieza única</span></figcaption>
         </figure>
         <figure class="reveal">
-          <img src="assets/img/dibujo-tortuga-grupo.jpg" width="1024" height="1024" loading="lazy" alt="Dibujo a tinta de varias tortugas con piernas humanas.">
-          <figcaption><span>Estudio para la serie</span><span>Tinta sobre papel</span></figcaption>
+          <img src="assets/img/dibujo-tortuga-grupo.jpg" width="1024" height="1024" loading="lazy" data-i18n-alt="serie.alt2" alt="Dibujo a tinta de varias tortugas con piernas humanas.">
+          <figcaption><span data-i18n="serie.cap2">Estudio para la serie</span><span data-i18n="serie.meta2">Tinta sobre papel</span></figcaption>
         </figure>
         <figure class="reveal">
-          <img src="assets/img/tortuga-terracota-01.jpg" width="900" height="1600" loading="lazy" alt="Tortuga de terracota con piernas humanas en el taller.">
-          <figcaption><span>Tortuga multípeda</span><span>Terracota · en proceso</span></figcaption>
+          <img src="assets/img/tortuga-terracota-01.jpg" width="900" height="1600" loading="lazy" data-i18n-alt="serie.alt3" alt="Tortuga de terracota con piernas humanas en el taller.">
+          <figcaption><span data-i18n="serie.cap3">Tortuga multípeda</span><span data-i18n="serie.meta3">Terracota · en proceso</span></figcaption>
         </figure>
         <figure class="reveal">
-          <img src="assets/img/dibujo-tortuga-03.jpg" width="1024" height="1024" loading="lazy" alt="Dibujo a tinta de una tortuga con piernas humanas irradiando del caparazón.">
-          <figcaption><span>Sin título</span><span>Tinta sobre papel</span></figcaption>
+          <img src="assets/img/dibujo-tortuga-03.jpg" width="1024" height="1024" loading="lazy" data-i18n-alt="serie.alt4" alt="Dibujo a tinta de una tortuga con piernas humanas irradiando del caparazón.">
+          <figcaption><span data-i18n="serie.cap4">Sin título</span><span data-i18n="serie.meta4">Tinta sobre papel</span></figcaption>
         </figure>
       </div>
     </div>
@@ -126,113 +131,113 @@
   <section class="obra section" id="obra">
     <div class="obra-head">
       <div>
-        <p class="label reveal">03 — Obra</p>
-        <h2 class="big reveal">Selección de <em>piezas</em></h2>
+        <p class="label reveal" data-i18n="obra.label">03 — Obra</p>
+        <h2 class="big reveal" data-i18n-html="obra.h2">Selección de <em>piezas</em></h2>
       </div>
       <div class="filters reveal" role="group" aria-label="Filtrar obra por técnica">
-        <button class="filter is-active" data-filter="all" aria-pressed="true">Todo <sup>22</sup></button>
-        <button class="filter" data-filter="ceramica" aria-pressed="false">Cerámica <sup>13</sup></button>
-        <button class="filter" data-filter="escultura" aria-pressed="false">Escultura <sup>3</sup></button>
-        <button class="filter" data-filter="dibujo" aria-pressed="false">Dibujo <sup>4</sup></button>
-        <button class="filter" data-filter="pintura" aria-pressed="false">Pintura <sup>2</sup></button>
+        <button class="filter is-active" data-filter="all" aria-pressed="true"><span data-i18n="obra.all">Todo</span> <sup>22</sup></button>
+        <button class="filter" data-filter="ceramica" aria-pressed="false"><span data-i18n="obra.ceramica">Cerámica</span> <sup>13</sup></button>
+        <button class="filter" data-filter="escultura" aria-pressed="false"><span data-i18n="obra.escultura">Escultura</span> <sup>3</sup></button>
+        <button class="filter" data-filter="dibujo" aria-pressed="false"><span data-i18n="obra.dibujo">Dibujo</span> <sup>4</sup></button>
+        <button class="filter" data-filter="pintura" aria-pressed="false"><span data-i18n="obra.pintura">Pintura</span> <sup>2</sup></button>
       </div>
     </div>
 
     <div class="gallery" id="gallery">
       <!-- cerámica -->
-      <figure class="work reveal" data-cat="ceramica">
+      <figure class="work reveal" data-cat="ceramica" data-key="figura-en-pie">
         <button class="work-btn" data-full="assets/img/figura-en-pie.jpg" data-title="Figura en pie" data-meta="Terracota">
           <img src="assets/img/figura-en-pie-thumb.jpg" width="700" height="1244" loading="lazy" alt="Escultura de terracota de una figura humana voluminosa de pie, vista de perfil.">
         </button>
         <figcaption><span>Figura en pie</span><span>Terracota</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
+      <figure class="work reveal" data-cat="ceramica" data-key="figura-corpuscular">
         <button class="work-btn" data-full="assets/img/figura-corpuscular.jpg" data-title="Figura corpuscular" data-meta="Terracota">
           <img src="assets/img/figura-corpuscular-thumb.jpg" width="394" height="700" loading="lazy" alt="Figura de terracota de gran volumen, modelada a mano.">
         </button>
         <figcaption><span>Figura corpuscular</span><span>Terracota</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
+      <figure class="work reveal" data-cat="ceramica" data-key="columna-rosa">
         <button class="work-btn" data-full="assets/img/columna-rosa.jpg" data-title="Columna" data-meta="Terracota">
           <img src="assets/img/columna-rosa-thumb.jpg" width="700" height="700" loading="lazy" alt="Columna de barro rosado con textura rugosa frente a la ventana del taller.">
         </button>
         <figcaption><span>Columna</span><span>Terracota</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
+      <figure class="work reveal" data-cat="ceramica" data-key="escultura-ondas">
         <button class="work-btn" data-full="assets/img/escultura-ondas.jpg" data-title="Figuras apiladas" data-meta="Terracota">
           <img src="assets/img/escultura-ondas-thumb.jpg" width="394" height="700" loading="lazy" alt="Escultura de terracota formada por figuras apiladas en ondas sobre una base.">
         </button>
         <figcaption><span>Figuras apiladas</span><span>Terracota</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
-        <button class="work-btn" data-full="assets/img/ceramica-color.jpg" data-title="Conjunto esmaltado" data-meta="Cerámica esmaltada">
+      <figure class="work reveal" data-cat="ceramica" data-key="ceramica-color">
+        <button class="work-btn" data-full="assets/img/ceramica-color.jpg" data-title="Conjunto esmaltado" data-meta="Cerámica">
           <img src="assets/img/ceramica-color-thumb.jpg" width="525" height="700" loading="lazy" alt="Conjunto de piezas de cerámica esmaltada en varios colores.">
         </button>
         <figcaption><span>Conjunto esmaltado</span><span>Cerámica</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
-        <button class="work-btn" data-full="assets/img/tortugas-mesa.jpg" data-title="Tortugas" data-meta="Terracota · mesa de taller">
+      <figure class="work reveal" data-cat="ceramica" data-key="tortugas-mesa">
+        <button class="work-btn" data-full="assets/img/tortugas-mesa.jpg" data-title="Tortugas" data-meta="Terracota">
           <img src="assets/img/tortugas-mesa-thumb.jpg" width="700" height="394" loading="lazy" alt="Varias tortugas de barro sobre la mesa del taller.">
         </button>
         <figcaption><span>Tortugas</span><span>Terracota</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
+      <figure class="work reveal" data-cat="ceramica" data-key="tortuga-terracota-02">
         <button class="work-btn" data-full="assets/img/tortuga-terracota-02.jpg" data-title="Tortuga multípeda" data-meta="Terracota">
           <img src="assets/img/tortuga-terracota-02-thumb.jpg" width="394" height="700" loading="lazy" alt="Tortuga de terracota con piernas humanas, vista lateral.">
         </button>
         <figcaption><span>Tortuga multípeda</span><span>Terracota</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
-        <button class="work-btn" data-full="assets/img/tortuga-verde.jpg" data-title="Tortuga vidriada" data-meta="Cerámica esmaltada">
+      <figure class="work reveal" data-cat="ceramica" data-key="tortuga-verde">
+        <button class="work-btn" data-full="assets/img/tortuga-verde.jpg" data-title="Tortuga vidriada" data-meta="Esmalte">
           <img src="assets/img/tortuga-verde-thumb.jpg" width="700" height="466" loading="lazy" alt="Tortuga de cerámica esmaltada en verde, con piernas humanas, sobre un estante.">
         </button>
         <figcaption><span>Tortuga vidriada</span><span>Esmalte</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
-        <button class="work-btn" data-full="assets/img/conjunto-ceramica-01.jpg" data-title="Conjunto" data-meta="Cerámica esmaltada">
+      <figure class="work reveal" data-cat="ceramica" data-key="conjunto-ceramica-01">
+        <button class="work-btn" data-full="assets/img/conjunto-ceramica-01.jpg" data-title="Conjunto" data-meta="Esmalte">
           <img src="assets/img/conjunto-ceramica-01-thumb.jpg" width="525" height="700" loading="lazy" alt="Conjunto de vasijas y figuras de cerámica esmaltada en colores vivos.">
         </button>
         <figcaption><span>Conjunto</span><span>Esmalte</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
-        <button class="work-btn" data-full="assets/img/conjunto-ceramica-02.jpg" data-title="Platos" data-meta="Cerámica esmaltada">
+      <figure class="work reveal" data-cat="ceramica" data-key="conjunto-ceramica-02">
+        <button class="work-btn" data-full="assets/img/conjunto-ceramica-02.jpg" data-title="Platos" data-meta="Esmalte">
           <img src="assets/img/conjunto-ceramica-02-thumb.jpg" width="525" height="700" loading="lazy" alt="Platos y vasijas de cerámica pintados a mano, vistos desde arriba.">
         </button>
         <figcaption><span>Platos</span><span>Esmalte</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
-        <button class="work-btn" data-full="assets/img/zapatos-ceramica.jpg" data-title="Zapatos" data-meta="Cerámica esmaltada">
+      <figure class="work reveal" data-cat="ceramica" data-key="zapatos-ceramica">
+        <button class="work-btn" data-full="assets/img/zapatos-ceramica.jpg" data-title="Zapatos" data-meta="Esmalte">
           <img src="assets/img/zapatos-ceramica-thumb.jpg" width="525" height="700" loading="lazy" alt="Serie de zapatos de cerámica esmaltada en colores, secando sobre una tabla.">
         </button>
         <figcaption><span>Zapatos</span><span>Esmalte</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
-        <button class="work-btn" data-full="assets/img/conjunto-ceramica-03.jpg" data-title="Conjunto II" data-meta="Cerámica esmaltada">
+      <figure class="work reveal" data-cat="ceramica" data-key="conjunto-ceramica-03">
+        <button class="work-btn" data-full="assets/img/conjunto-ceramica-03.jpg" data-title="Conjunto II" data-meta="Esmalte">
           <img src="assets/img/conjunto-ceramica-03-thumb.jpg" width="525" height="700" loading="lazy" alt="Grupo de piezas de cerámica esmaltada de colores apiladas en el taller.">
         </button>
         <figcaption><span>Conjunto II</span><span>Esmalte</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="ceramica">
-        <button class="work-btn" data-full="assets/img/conjunto-ceramica-04.jpg" data-title="Conjunto III" data-meta="Cerámica esmaltada · taller">
+      <figure class="work reveal" data-cat="ceramica" data-key="conjunto-ceramica-04">
+        <button class="work-btn" data-full="assets/img/conjunto-ceramica-04.jpg" data-title="Conjunto III" data-meta="Taller">
           <img src="assets/img/conjunto-ceramica-04-thumb.jpg" width="525" height="700" loading="lazy" alt="Vista amplia del taller con decenas de piezas de cerámica esmaltada.">
         </button>
         <figcaption><span>Conjunto III</span><span>Taller</span></figcaption>
       </figure>
 
       <!-- escultura -->
-      <figure class="work reveal" data-cat="escultura">
-        <button class="work-btn" data-full="assets/img/tortuga-bronce-02.jpg" data-title="Tortuga multípeda" data-meta="Bronce · pieza única">
+      <figure class="work reveal" data-cat="escultura" data-key="tortuga-bronce-02">
+        <button class="work-btn" data-full="assets/img/tortuga-bronce-02.jpg" data-title="Tortuga multípeda" data-meta="Bronce">
           <img src="assets/img/tortuga-bronce-02-thumb.jpg" width="700" height="700" loading="lazy" alt="Escultura en bronce de una tortuga con piernas humanas sobre base circular.">
         </button>
         <figcaption><span>Tortuga multípeda</span><span>Bronce</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="escultura">
+      <figure class="work reveal" data-cat="escultura" data-key="armazon-figuras-01">
         <button class="work-btn" data-full="assets/img/armazon-figuras-01.jpg" data-title="Armazón de figuras" data-meta="Madera y escayola">
           <img src="assets/img/armazon-figuras-01-thumb.jpg" width="700" height="700" loading="lazy" alt="Estructura abierta de madera y escayola repleta de pequeñas figuras.">
         </button>
         <figcaption><span>Armazón de figuras</span><span>Madera y escayola</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="escultura">
+      <figure class="work reveal" data-cat="escultura" data-key="figura-alada">
         <button class="work-btn" data-full="assets/img/figura-alada.jpg" data-title="Figura alada" data-meta="Terracota y metal">
           <img src="assets/img/figura-alada-thumb.jpg" width="394" height="700" loading="lazy" alt="Figura de terracota con una estructura alada de metal, sobre soporte.">
         </button>
@@ -240,88 +245,88 @@
       </figure>
 
       <!-- dibujo -->
-      <figure class="work reveal" data-cat="dibujo">
-        <button class="work-btn" data-full="assets/img/dibujo-tortuga-grupo.jpg" data-title="Estudio para la serie" data-meta="Tinta sobre papel">
+      <figure class="work reveal" data-cat="dibujo" data-key="dibujo-tortuga-grupo">
+        <button class="work-btn" data-full="assets/img/dibujo-tortuga-grupo.jpg" data-title="Estudio para la serie" data-meta="Tinta / papel">
           <img src="assets/img/dibujo-tortuga-grupo-thumb.jpg" width="700" height="700" loading="lazy" alt="Dibujo a tinta de un grupo de tortugas con piernas humanas.">
         </button>
         <figcaption><span>Estudio para la serie</span><span>Tinta / papel</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="dibujo">
-        <button class="work-btn" data-full="assets/img/dibujo-tortuga-02.jpg" data-title="Sin título" data-meta="Tinta sobre papel">
+      <figure class="work reveal" data-cat="dibujo" data-key="dibujo-tortuga-02">
+        <button class="work-btn" data-full="assets/img/dibujo-tortuga-02.jpg" data-title="Sin título" data-meta="Tinta / papel">
           <img src="assets/img/dibujo-tortuga-02-thumb.jpg" width="700" height="700" loading="lazy" alt="Boceto a tinta de una tortuga con piernas humanas desplegadas.">
         </button>
         <figcaption><span>Sin título</span><span>Tinta / papel</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="dibujo">
-        <button class="work-btn" data-full="assets/img/dibujo-tortuga-03.jpg" data-title="Sin título" data-meta="Tinta sobre papel">
+      <figure class="work reveal" data-cat="dibujo" data-key="dibujo-tortuga-03">
+        <button class="work-btn" data-full="assets/img/dibujo-tortuga-03.jpg" data-title="Sin título" data-meta="Tinta / papel">
           <img src="assets/img/dibujo-tortuga-03-thumb.jpg" width="700" height="700" loading="lazy" alt="Dibujo a tinta de una tortuga con piernas humanas irradiando del caparazón.">
         </button>
         <figcaption><span>Sin título</span><span>Tinta / papel</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="dibujo">
-        <button class="work-btn" data-full="assets/img/dibujo-tortuga-04.jpg" data-title="Sin título" data-meta="Tinta sobre papel">
+      <figure class="work reveal" data-cat="dibujo" data-key="dibujo-tortuga-04">
+        <button class="work-btn" data-full="assets/img/dibujo-tortuga-04.jpg" data-title="Sin título" data-meta="Tinta / papel">
           <img src="assets/img/dibujo-tortuga-04-thumb.jpg" width="700" height="700" loading="lazy" alt="Dibujo a tinta de una tortuga con múltiples piernas humanas abiertas.">
         </button>
         <figcaption><span>Sin título</span><span>Tinta / papel</span></figcaption>
       </figure>
 
       <!-- pintura -->
-      <figure class="work reveal" data-cat="pintura">
-        <button class="work-btn" data-full="assets/img/pintura-alada-amarilla.jpg" data-title="Figura alada" data-meta="Técnica mixta sobre tabla">
+      <figure class="work reveal" data-cat="pintura" data-key="pintura-alada-amarilla">
+        <button class="work-btn" data-full="assets/img/pintura-alada-amarilla.jpg" data-title="Figura alada" data-meta="Técnica mixta">
           <img src="assets/img/pintura-alada-amarilla-thumb.jpg" width="436" height="700" loading="lazy" alt="Pintura de una figura alada amarilla sobre fondo violeta, enmarcada.">
         </button>
         <figcaption><span>Figura alada</span><span>Técnica mixta</span></figcaption>
       </figure>
-      <figure class="work reveal" data-cat="pintura">
-        <button class="work-btn" data-full="assets/img/pintura-figura-azul.jpg" data-title="Figura" data-meta="Técnica mixta sobre tabla">
+      <figure class="work reveal" data-cat="pintura" data-key="pintura-figura-azul">
+        <button class="work-btn" data-full="assets/img/pintura-figura-azul.jpg" data-title="Figura" data-meta="Técnica mixta">
           <img src="assets/img/pintura-figura-azul-thumb.jpg" width="446" height="700" loading="lazy" alt="Pintura de una figura amarilla con puntos azules sobre fondo azul oscuro, enmarcada.">
         </button>
         <figcaption><span>Figura</span><span>Técnica mixta</span></figcaption>
       </figure>
     </div>
 
-    <p class="gallery-note reveal">Piezas únicas. Las medidas y la disponibilidad se consultan por correo.</p>
+    <p class="gallery-note reveal" data-i18n="obra.note">Piezas únicas. Las medidas y la disponibilidad se consultan por WhatsApp.</p>
   </section>
 
   <!-- ───────────────────────── TALLER ───────────────────────── -->
   <section class="taller section" id="taller">
     <div class="taller-media">
       <figure class="taller-wide reveal">
-        <img src="assets/img/taller-interior.jpg" width="1600" height="1066" loading="lazy" alt="Interior del taller con Fermín trabajando junto a un cartel que dice Tienda de Cerámica.">
-        <figcaption><span>El taller</span><span>Santiago de Cuba</span></figcaption>
+        <img src="assets/img/taller-interior.jpg" width="1600" height="1066" loading="lazy" data-i18n-alt="taller.alt1" alt="Interior del taller con Fermín trabajando junto a un cartel que dice Tienda de Cerámica.">
+        <figcaption><span data-i18n="taller.cap1">El taller</span><span data-i18n="taller.cap2">Santiago de Cuba</span></figcaption>
       </figure>
       <div class="taller-pair">
         <figure class="reveal">
-          <img src="assets/img/taller-01.jpg" width="737" height="1600" loading="lazy" alt="Fermín trabajando sobre una estructura de alambre en el taller.">
+          <img src="assets/img/taller-01.jpg" width="737" height="1600" loading="lazy" data-i18n-alt="taller.alt2" alt="Fermín trabajando sobre una estructura de alambre en el taller.">
         </figure>
         <figure class="reveal">
-          <img src="assets/img/taller-violin-02.jpg" width="810" height="1080" loading="lazy" alt="Fermín tallando formas de violín en barro junto a la ventana.">
+          <img src="assets/img/taller-violin-02.jpg" width="810" height="1080" loading="lazy" data-i18n-alt="taller.alt3" alt="Fermín tallando formas de violín en barro junto a la ventana.">
         </figure>
       </div>
     </div>
 
     <div class="taller-copy">
-      <p class="label reveal">04 — El taller</p>
-      <h2 class="big reveal">Del barro al bronce,<br><em>sin atajos</em></h2>
-      <p class="reveal">Todo empieza en la mesa: un bloque de barro, alambre, una idea que todavía no sabe qué forma tiene. El proceso es lento y se ve en la pieza final — el gesto queda, la huella queda, el error también.</p>
+      <p class="label reveal" data-i18n="taller.label">04 — El taller</p>
+      <h2 class="big reveal" data-i18n-html="taller.h2">Del barro al bronce,<br><em>sin atajos</em></h2>
+      <p class="reveal" data-i18n="taller.p">Todo empieza en la mesa: un bloque de barro, alambre, una idea que todavía no sabe qué forma tiene. El proceso es lento y se ve en la pieza final — el gesto queda, la huella queda, el error también.</p>
 
       <ol class="steps">
-        <li class="reveal"><span class="step-n">01</span><div><h3>Modelado</h3><p>La figura se construye a mano, por dentro y por fuera. Sin molde: cada pieza es irrepetible.</p></div></li>
-        <li class="reveal"><span class="step-n">02</span><div><h3>Secado</h3><p>Semanas de espera controlada. El barro se contrae, aparece la grieta y se decide si se queda.</p></div></li>
-        <li class="reveal"><span class="step-n">03</span><div><h3>Cocción</h3><p>El horno fija el color y el peso. Lo que sale no siempre es lo que entró: ahí está la parte viva.</p></div></li>
-        <li class="reveal"><span class="step-n">04</span><div><h3>Bronce</h3><p>Solo algunas formas merecen durar más que el barro. Entonces se funden y la pieza cambia de temperatura.</p></div></li>
+        <li class="reveal"><span class="step-n">01</span><div><h3 data-i18n="taller.s1">Modelado</h3><p data-i18n="taller.s1p">La figura se construye a mano, por dentro y por fuera. Sin molde: cada pieza es irrepetible.</p></div></li>
+        <li class="reveal"><span class="step-n">02</span><div><h3 data-i18n="taller.s2">Secado</h3><p data-i18n="taller.s2p">Semanas de espera controlada. El barro se contrae, aparece la grieta y se decide si se queda.</p></div></li>
+        <li class="reveal"><span class="step-n">03</span><div><h3 data-i18n="taller.s3">Cocción</h3><p data-i18n="taller.s3p">El horno fija el color y el peso. Lo que sale no siempre es lo que entró: ahí está la parte viva.</p></div></li>
+        <li class="reveal"><span class="step-n">04</span><div><h3 data-i18n="taller.s4">Bronce</h3><p data-i18n="taller.s4p">Solo algunas formas merecen durar más que el barro. Entonces se funden y la pieza cambia de temperatura.</p></div></li>
       </ol>
     </div>
   </section>
 
   <!-- ───────────────────────── HORNO ───────────────────────── -->
   <section class="horno" aria-label="La cocción">
-    <img src="assets/img/horno-02.jpg" width="1110" height="1600" loading="lazy" alt="Fermín junto al horno encendido, iluminado por la luz roja del fuego.">
+    <img src="assets/img/horno-02.jpg" width="1110" height="1600" loading="lazy" data-i18n-alt="horno.alt" alt="Fermín junto al horno encendido, iluminado por la luz roja del fuego.">
     <div class="horno-copy">
-      <p class="label label-light reveal">La cocción</p>
-      <h2 class="reveal">El fuego decide<br><em>lo que dura</em></h2>
-      <p class="reveal">De madrugada, el taller se vuelve rojo. La pieza que salió del barro se juega su color, su peso y su sonido en una sola noche. Lo que el horno acepta, se queda; lo que no, se rompe y vuelve a empezar.</p>
-      <p class="reveal horno-meta">Hornos de leña · Santiago de Cuba</p>
+      <p class="label label-light reveal" data-i18n="horno.label">La cocción</p>
+      <h2 class="reveal" data-i18n-html="horno.h2">El fuego decide<br><em>lo que dura</em></h2>
+      <p class="reveal" data-i18n="horno.p">De madrugada, el taller se vuelve rojo. La pieza que salió del barro se juega su color, su peso y su sonido en una sola noche. Lo que el horno acepta, se queda; lo que no, se rompe y vuelve a empezar.</p>
+      <p class="reveal horno-meta" data-i18n="horno.meta">Hornos de leña · Santiago de Cuba</p>
     </div>
   </section>
 
@@ -330,24 +335,24 @@
     <div class="bio-grid">
       <div class="bio-photos">
         <figure class="reveal">
-          <img src="assets/img/retrato-fermin-03.jpg" width="1080" height="1080" loading="lazy" alt="Fermín Barrera en el taller, con delantal, entre esculturas.">
+          <img src="assets/img/retrato-fermin-03.jpg" width="1080" height="1080" loading="lazy" data-i18n-alt="bio.alt1" alt="Fermín Barrera en el taller, con delantal, entre esculturas.">
         </figure>
         <figure class="reveal">
-          <img src="assets/img/dibujo-taller-02.jpg" width="526" height="756" loading="lazy" alt="Fermín dibujando en su mesa de trabajo, en penumbra.">
+          <img src="assets/img/dibujo-taller-02.jpg" width="526" height="756" loading="lazy" data-i18n-alt="bio.alt2" alt="Fermín dibujando en su mesa de trabajo, en penumbra.">
         </figure>
       </div>
       <div class="bio-copy">
-        <p class="label reveal">05 — Biografía</p>
+        <p class="label reveal" data-i18n="bio.label">05 — Biografía</p>
         <h2 class="big reveal">Fermín<br>Barrera<br><em>Hernández</em></h2>
-        <p class="reveal">Nacido en <strong>Santiago de Cuba</strong> el 7 de julio de 1990, Fermín Barrera Hernández trabaja la cerámica, la escultura y el dibujo como un mismo oficio: mirar el cuerpo y devolverlo en materia.</p>
-        <p class="reveal">Sus piezas parten de la figura humana —cuerpos que se apilan, se estiran, pierden los brazos o multiplican las piernas— y terminan convertidas en animales, columnas y arquitecturas imposibles. El dibujo funciona como cuaderno de campo: cientos de líneas que ensayan la misma idea hasta encontrar su peso.</p>
-        <p class="reveal">Vive y trabaja en Santiago de Cuba, donde mantiene su taller abierto a visitas concertadas.</p>
+        <p class="reveal" data-i18n-html="bio.p1">Nacido en <strong>Santiago de Cuba</strong> el 7 de julio de 1990, Fermín Barrera Hernández trabaja la cerámica, la escultura y el dibujo como un mismo oficio: mirar el cuerpo y devolverlo en materia.</p>
+        <p class="reveal" data-i18n="bio.p2">Sus piezas parten de la figura humana —cuerpos que se apilan, se estiran, pierden los brazos o multiplican las piernas— y terminan convertidas en animales, columnas y arquitecturas imposibles. El dibujo funciona como cuaderno de campo: cientos de líneas que ensayan la misma idea hasta encontrar su peso.</p>
+        <p class="reveal" data-i18n="bio.p3">Vive y trabaja en Santiago de Cuba, donde mantiene su taller abierto a visitas concertadas.</p>
 
         <dl class="ficha reveal">
-          <div><dt>Nacimiento</dt><dd>7 de julio de 1990 · Santiago de Cuba</dd></div>
-          <div><dt>Disciplinas</dt><dd>Cerámica · escultura · dibujo · pintura</dd></div>
-          <div><dt>Materiales</dt><dd>Terracota · bronce · madera · tinta · técnica mixta</dd></div>
-          <div><dt>Taller</dt><dd>Santiago de Cuba · visitas con cita</dd></div>
+          <div><dt data-i18n="bio.dt1">Nacimiento</dt><dd data-i18n="bio.dd1">7 de julio de 1990 · Santiago de Cuba</dd></div>
+          <div><dt data-i18n="bio.dt2">Disciplinas</dt><dd data-i18n="bio.dd2">Cerámica · escultura · dibujo · pintura</dd></div>
+          <div><dt data-i18n="bio.dt3">Materiales</dt><dd data-i18n="bio.dd3">Terracota · bronce · madera · tinta · técnica mixta</dd></div>
+          <div><dt data-i18n="bio.dt4">Taller</dt><dd data-i18n="bio.dd4">Santiago de Cuba · visitas con cita</dd></div>
         </dl>
       </div>
     </div>
@@ -357,39 +362,39 @@
   <section class="contacto" id="contacto">
     <div class="contacto-inner">
       <header class="contacto-head">
-        <p class="label label-light reveal">06 — Contacto</p>
-        <h2 class="reveal">Hablemos de<br><em>una pieza</em></h2>
-        <p class="reveal">Consultas sobre obra disponible, encargos, visitas al taller o proyectos de exposición. Escríbeme por WhatsApp o Instagram.</p>
+        <p class="label label-light reveal" data-i18n="contacto.label">06 — Contacto</p>
+        <h2 class="reveal" data-i18n-html="contacto.h2">Hablemos de<br><em>una pieza</em></h2>
+        <p class="reveal" data-i18n="contacto.p">Consultas sobre obra disponible, encargos, visitas al taller o proyectos de exposición. Escríbeme por WhatsApp o Instagram.</p>
       </header>
 
       <div class="contacto-grid">
         <form class="form reveal" id="contact-form" novalidate>
           <div class="field">
-            <label for="nombre">Nombre</label>
-            <input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Tu nombre">
+            <label for="nombre" data-i18n="form.name">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required data-i18n-placeholder="form.namePh" placeholder="Tu nombre">
           </div>
           <div class="field">
-            <label for="interes">Me interesa</label>
+            <label for="interes" data-i18n="form.interest">Me interesa</label>
             <select id="interes" name="interes">
-              <option>Obra disponible</option>
-              <option>Encargo</option>
-              <option>Visita al taller</option>
-              <option>Exposición / prensa</option>
-              <option>Otra cosa</option>
+              <option data-i18n="form.opt1">Obra disponible</option>
+              <option data-i18n="form.opt2">Encargo</option>
+              <option data-i18n="form.opt3">Visita al taller</option>
+              <option data-i18n="form.opt4">Exposición / prensa</option>
+              <option data-i18n="form.opt5">Otra cosa</option>
             </select>
           </div>
           <div class="field">
-            <label for="mensaje">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntame qué tienes en mente…"></textarea>
+            <label for="mensaje" data-i18n="form.message">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required data-i18n-placeholder="form.messagePh" placeholder="Cuéntame qué tienes en mente…"></textarea>
           </div>
-          <button class="btn btn-light" type="submit">Enviar por WhatsApp <span aria-hidden="true">↗</span></button>
+          <button class="btn btn-light" type="submit"><span data-i18n="form.submit">Enviar por WhatsApp</span> <span aria-hidden="true">↗</span></button>
           <p class="form-note" id="form-note" role="status"></p>
         </form>
 
         <aside class="contacto-info reveal">
           <div class="info-block">
-            <p class="info-label">Taller</p>
-            <p>Santiago de Cuba<br>Cuba</p>
+            <p class="info-label" data-i18n="info.studio">Taller</p>
+            <p data-i18n-html="info.studioValue">Santiago de Cuba<br>Cuba</p>
           </div>
           <div class="info-block">
             <p class="info-label">WhatsApp</p>
@@ -400,8 +405,8 @@
             <p><a href="https://www.instagram.com/fermin.barrera90" target="_blank" rel="noopener">@fermin.barrera90</a></p>
           </div>
           <div class="info-block">
-            <p class="info-label">Visitas</p>
-            <p>Con cita previa<br>Lunes a viernes</p>
+            <p class="info-label" data-i18n="info.visits">Visitas</p>
+            <p data-i18n-html="info.visitsValue">Con cita previa<br>Lunes a viernes</p>
           </div>
         </aside>
       </div>
@@ -414,11 +419,11 @@
   <div class="foot-top">
     <p class="foot-name">Fermín<br><em>Barrera</em></p>
     <nav class="foot-nav" aria-label="Pie de página">
-      <a href="#serie">Serie</a>
-      <a href="#obra">Obra</a>
-      <a href="#taller">Taller</a>
-      <a href="#bio">Biografía</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#serie" data-i18n="nav.serie">Serie</a>
+      <a href="#obra" data-i18n="nav.obra">Obra</a>
+      <a href="#taller" data-i18n="nav.taller">Taller</a>
+      <a href="#bio" data-i18n="nav.bio">Biografía</a>
+      <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
     </nav>
     <div class="foot-meta">
       <p>Santiago de Cuba · 1990</p>
@@ -428,8 +433,8 @@
   </div>
   <div class="foot-bottom">
     <p>© <span id="year">2026</span> Fermín Barrera Hernández</p>
-    <p class="foot-note">Sitio preliminar · textos y datos de contacto pendientes de validación con el artista.</p>
-    <a href="#top" class="to-top">Volver arriba <span aria-hidden="true">↑</span></a>
+    <p class="foot-note" data-i18n="foot.note">Sitio preliminar · textos y datos pendientes de validación con el artista.</p>
+    <a href="#top" class="to-top"><span data-i18n="foot.top">Volver arriba</span> <span aria-hidden="true">↑</span></a>
   </div>
 </footer>
 
@@ -444,6 +449,7 @@
   </figure>
 </div>
 
+<script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

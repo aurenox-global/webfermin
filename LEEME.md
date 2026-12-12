@@ -1,6 +1,7 @@
 # WebFermin — Fermín Barrera Hernández
 
 Sitio web de obra para el artista **Fermín Barrera Hernández** (Santiago de Cuba, 7 de julio de 1990).
+Bilingüe **español / inglés** con selector ES·EN en la cabecera (guarda la preferencia y admite `?lang=en`).
 Referencia de estructura y ritmo editorial: [ScoutM5 de Mobirise](https://mobirise.com/extensions/scoutm5/),
 reinterpretada en clave de portfolio de arte (papel cálido, tipografía serif grande, numeración de secciones,
 fichas monoespaciadas y galería con lightbox).
