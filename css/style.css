@@ -317,6 +317,7 @@ p:last-child{margin-bottom:0}
 .info-label{font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(243,237,227,.6);margin-bottom:.35rem}
 .info-block p{font-size:.98rem;margin:0;line-height:1.45}
 .info-block a{border-bottom:1px solid rgba(243,237,227,.35);transition:border-color .25s}
+.info-link{font-family:var(--mono);font-size:.6rem !important;letter-spacing:.12em;text-transform:uppercase;margin-top:.45rem !important;color:rgba(243,237,227,.72)}
 .info-block a:hover{border-color:var(--paper)}
 
 /* ── pie ── */

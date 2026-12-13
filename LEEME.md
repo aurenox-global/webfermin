@@ -47,6 +47,7 @@ Solo están verificados el nombre, la fecha y el lugar de nacimiento. Todo lo de
 
 - [x] **Instagram**: https://www.instagram.com/fermin.barrera90
 - [x] **WhatsApp**: +53 5 555 4588 (el formulario abre WhatsApp con el mensaje ya escrito)
+- [x] **Taller**: Taller de Cerámica Varadero 60, Matanzas (dirección confirmada 13-12)
 - [ ] **Correo**: no hay correo público; si Fermín quiere uno, añadir bloque en contacto.
 - [ ] **Títulos y materiales** de las piezas: se han usado títulos descriptivos («Sin título», «Figura en pie», «Conjunto»…) y materiales observables en las fotos. Confirmar con el artista.
 - [ ] **Años** de las obras: omitidos a propósito para no inventar cronología.
