@@ -328,6 +328,22 @@
     var desc = document.querySelector('meta[name="description"]');
     if (desc) desc.setAttribute('content', t('meta.desc', lang));
 
+    // SEO: canonical, Open Graph y Twitter siguen al idioma activo
+    var pageUrl = 'https://aurenox-global.github.io/webfermin/' + (lang === 'en' ? '?lang=en' : '');
+    function setMeta(sel, val) {
+      var el = document.querySelector(sel);
+      if (el) el.setAttribute('content', val);
+    }
+    setMeta('meta[property="og:title"]', t('meta.title', lang));
+    setMeta('meta[property="og:description"]', t('meta.desc', lang));
+    setMeta('meta[property="og:url"]', pageUrl);
+    setMeta('meta[property="og:locale"]', lang === 'en' ? 'en_US' : 'es_ES');
+    setMeta('meta[property="og:locale:alternate"]', lang === 'en' ? 'es_ES' : 'en_US');
+    setMeta('meta[name="twitter:title"]', t('meta.title', lang));
+    setMeta('meta[name="twitter:description"]', t('meta.desc', lang));
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute('href', pageUrl);
+
     applyWorks(lang);
 
     Array.prototype.forEach.call(document.querySelectorAll('.lang button'), function (b) {

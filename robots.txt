@@ -1,0 +1,10 @@
+# Fermín Barrera Hernández — https://aurenox-global.github.io/webfermin/
+User-agent: *
+Allow: /
+Disallow: /_src/
+
+# Imágenes: permitir vista previa grande en Google
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://aurenox-global.github.io/webfermin/sitemap.xml

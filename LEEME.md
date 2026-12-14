@@ -70,3 +70,35 @@ Solo están verificados el nombre, la fecha y el lugar de nacimiento. Todo lo de
 
 Al ser estático, se puede subir tal cual a Netlify, Cloudflare Pages, GitHub Pages o cualquier hosting con FTP.
 Antes de publicar: sustituir los placeholders, revisar los textos con Fermín y borrar `_src/` del paquete subido.
+
+## SEO / aparición en Google (14-12)
+
+Objetivo: que al buscar **«Fermín Barrera»** / **«Fermin Barrera»** aparezca esta web como resultado
+principal (panel de persona + imágenes).
+
+Ya implementado:
+
+- `<title>` y `<meta name="description">` con el nombre completo + oficio + lugar («ceramista y escultor cubano, Santiago de Cuba 1990»).
+- `meta robots` con `max-image-preview:large` (miniaturas grandes en Google Imágenes).
+- `link rel="canonical"` + `hreflang` es / en / x-default (se actualizan solos al cambiar de idioma).
+- Open Graph completo (imagen 1200×630 `assets/img/og-fermin.jpg`) y Twitter Card `summary_large_image`
+  → las tarjetas al compartir en WhatsApp/Facebook/Instagram ya salen con imagen y nombre.
+- **Datos estructurados JSON-LD** (`Person` + `WebSite` + `ProfilePage`) en `index.html`:
+  nombre, `alternateName` («Fermin Barrera» sin tilde), fecha y lugar de nacimiento, oficio,
+  nacionalidad, taller (Matanzas), `sameAs` a Instagram y Facebook. Esto es lo que permite que Google
+  lo entienda como *persona* y pueda mostrar panel de conocimiento.
+- `robots.txt` y `sitemap.xml` (con imágenes y variantes de idioma) en la raíz del repo.
+
+### Pasos que dependen de Andrés / Fermín (sin esto no hay indexación rápida)
+
+1. **Google Search Console** → https://search.google.com/search-console
+   - Añadir propiedad de *prefijo de URL*: `https://aurenox-global.github.io/webfermin/`
+   - Verificar con la etiqueta HTML: pegar el `<meta name="google-site-verification" ...>` en el `<head>`
+     (hay un hueco reservado con un comentario). Luego «Solicitar indexación» de la URL.
+   - Enviar el sitemap: `sitemap.xml`.
+2. **Bing Webmaster Tools** (opcional) → mismo sitemap.
+3. **Enlaces externos** (lo que más pesa): poner la URL en la biografía de Instagram
+   (@fermin.barrera90), en el perfil de Facebook y en cualquier nota/prensa. Sin enlaces, Google
+   tarda mucho más en asociar el nombre con la web.
+4. **Dominio propio** (`ferminbarrera.com`): github.io es un subdominio compartido; un dominio propio
+   con el nombre del artista posiciona mucho mejor. Se puede configurar después sin rehacer nada.

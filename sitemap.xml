@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://aurenox-global.github.io/webfermin/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurenox-global.github.io/webfermin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurenox-global.github.io/webfermin/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurenox-global.github.io/webfermin/"/>
+    <image:image>
+      <image:loc>https://aurenox-global.github.io/webfermin/assets/img/retrato-fermin-01.jpg</image:loc>
+      <image:title>Fermín Barrera Hernández en su taller</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aurenox-global.github.io/webfermin/assets/img/tortuga-bronce-02.jpg</image:loc>
+      <image:title>Tortuga multípeda, escultura en bronce — Fermín Barrera Hernández</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aurenox-global.github.io/webfermin/assets/img/tortuga-terracota-01.jpg</image:loc>
+      <image:title>Tortuga multípeda en terracota — Fermín Barrera Hernández</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aurenox-global.github.io/webfermin/assets/img/figura-alada.jpg</image:loc>
+      <image:title>Figura alada, terracota y metal — Fermín Barrera Hernández</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://aurenox-global.github.io/webfermin/?lang=en</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aurenox-global.github.io/webfermin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aurenox-global.github.io/webfermin/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aurenox-global.github.io/webfermin/"/>
+  </url>
+</urlset>
